@@ -1,0 +1,6 @@
+{
+  "name": "Brainify Educational Platform",
+  "description": "An interactive educational portal for AI, digital marketing, and content creation paths, featuring a script-writing studio, teleprompter panel, and host profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

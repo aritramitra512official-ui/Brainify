@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-brand-primary: #6366F1;
+  --color-brand-secondary: #A855F7;
+  --color-accent-pink: #EC4899;
+  --color-accent-green: #10B981;
+}
+
+/* Bento Grid Theme Variables & Custom Utilities */
+.bento-bg {
+  background-color: #080808;
+}
+
+.bento-card {
+  background-color: #121214;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1.5rem; /* rounded-3xl equivalent */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+}
+
+.bento-badge {
+  background-color: rgba(99, 102, 241, 0.15);
+  color: #818CF8;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+}
+
+.bento-badge-marketing {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #34D399;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+}
+
+.bento-badge-content {
+  background-color: rgba(236, 72, 153, 0.15);
+  color: #F472B6;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(18, 18, 20, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Glowing text aura effect */
+.text-glow {
+  text-shadow: 0 0 16px rgba(99, 102, 241, 0.4);
+}
+
+.text-glow-pink {
+  text-shadow: 0 0 16px rgba(236, 72, 153, 0.4);
+}
+
+/* Custom teleprompter transition list custom style */
+.teleprompter-line {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Pulse animation for active playback */
+@keyframes softPulse {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+}
+
+.pulsing-indicator {
+  animation: softPulse 1.8s infinite ease-in-out;
+}
+
